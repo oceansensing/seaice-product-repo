@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "sit-cs2smos-arctic",
+ "title": "Sea ice thickness, Arctic, 7 day means from CryoSat-2 and SMOS, October to April (AWI)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:27:41Z",
+ "updated": "2026-12-05T12:27:41Z",
+ "hour": "2026-11-30T00:00:00Z",
+ "modelRun": null,
+ "source": "AWI CryoSat-2 and SMOS / Copernicus Marine",
+ "hours": [
+  "2026-11-30T00:00:00Z"
+ ],
+ "files": {
+  "sit-cs2smos-arctic.json": {
+   "bytes": 535329,
+   "sha256": "3018422740be9b9d54aadbd6a267aafb645d52d0d1cb8d9c7bd1bac9c8cf3230"
+  }
+ },
+ "tiles": {
+  "tiles-sit-cs2smos-arctic": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

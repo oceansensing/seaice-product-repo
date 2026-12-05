@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "sic-osisaf",
+ "title": "Sea ice concentration, both poles, daily, AMSR at 10 km (EUMETSAT OSI SAF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:27:41Z",
+ "updated": "2026-12-05T06:30:59Z",
+ "hour": "2026-12-04T00:00:00Z",
+ "modelRun": null,
+ "source": "EUMETSAT OSI SAF / Copernicus Marine",
+ "hours": [
+  "2026-12-04T00:00:00Z"
+ ],
+ "files": {
+  "sic-osisaf.json": {
+   "bytes": 1132930,
+   "sha256": "5782506eb321cb7d4f41761f5eb1e991ea146cac3b54303392966fcf02bf0030"
+  }
+ },
+ "tiles": {
+  "tiles-sic-osisaf": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

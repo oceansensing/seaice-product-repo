@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "sidrift-dtu",
+ "title": "Sea ice drift from Sentinel-1 SAR, both poles, 24 hour composites every 12 hours (DTU Space)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:27:41Z",
+ "updated": "2026-12-05T12:27:41Z",
+ "hour": "2026-12-05T00:00:00Z",
+ "modelRun": null,
+ "source": "DTU Space / Copernicus Marine",
+ "hours": [
+  "2026-12-05T00:00:00Z"
+ ],
+ "files": {
+  "sidrift-dtu.json": {
+   "bytes": 2578963,
+   "sha256": "1a03657d3e7aa3c8b37d5505574cf760f3fc821f7598dfdb08bef1972716991c"
+  }
+ },
+ "tiles": {
+  "tiles-sidrift-dtu": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}
