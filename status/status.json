@@ -1,0 +1,259 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-12T18:29:31Z",
+ "mode": "full",
+ "run": {
+  "id": "49009747910",
+  "url": "https://github.com/oceansensing/seaice-product-repo/actions/runs/49009747910"
+ },
+ "schedule": {
+  "crons": [
+   "17 */3 * * *"
+  ],
+  "longestGapHours": 3.0
+ },
+ "products": {
+  "sic-osisaf": {
+   "title": "Sea ice concentration, both poles, daily, AMSR at 10 km (EUMETSAT OSI SAF)",
+   "roots": [
+    "sic-osisaf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T03:29:32Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "EUMETSAT OSI SAF / Copernicus Marine",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 42.49,
+   "nearestOffsetHours": 42.49
+  },
+  "siedge-osisaf": {
+   "title": "Sea ice edge, both poles, daily: open water, open ice, closed ice (EUMETSAT OSI SAF)",
+   "roots": [
+    "siedge-osisaf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T06:35:50Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "EUMETSAT OSI SAF / Copernicus Marine",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 42.49,
+   "nearestOffsetHours": 42.49
+  },
+  "sitype-osisaf": {
+   "title": "Sea ice type, both poles, daily: open water, first-year, multi-year, ambiguous (EUMETSAT OSI SAF)",
+   "roots": [
+    "sitype-osisaf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T06:35:50Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "EUMETSAT OSI SAF / Copernicus Marine",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 42.49,
+   "nearestOffsetHours": 42.49
+  },
+  "sidrift-osisaf": {
+   "title": "Sea ice drift, both poles, over 48 hours at 62.5 km (EUMETSAT OSI SAF)",
+   "roots": [
+    "sidrift-osisaf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T06:35:50Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "EUMETSAT OSI SAF / Copernicus Marine",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 42.49,
+   "nearestOffsetHours": 42.49
+  },
+  "sidrift-dtu": {
+   "title": "Sea ice drift from Sentinel-1 SAR, both poles, 24 hour composites every 12 hours (DTU Space)",
+   "roots": [
+    "sidrift-dtu.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T12:31:20Z",
+   "hour": "2026-12-12T00:00:00Z",
+   "modelRun": null,
+   "source": "DTU Space / Copernicus Marine",
+   "hours": [
+    "2026-12-12T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 18.49,
+   "nearestOffsetHours": 18.49
+  },
+  "sic-dmi-arctic": {
+   "title": "Sea ice concentration, Arctic, daily at 1 km from SAR and AMSR (DMI)",
+   "roots": [
+    "sic-dmi-arctic.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T03:29:32Z",
+   "hour": "2026-12-10T00:00:00Z",
+   "modelRun": null,
+   "source": "DMI / Copernicus Marine",
+   "hours": [
+    "2026-12-10T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 66.49,
+   "nearestOffsetHours": 66.49
+  },
+  "sic-dmi-antarctic": {
+   "title": "Sea ice concentration, Antarctic, at 1 km from SAR swaths, the newest of 7 days with its age (DMI)",
+   "roots": [
+    "sic-dmi-antarctic.json",
+    "sic-dmi-antarctic-age.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-11-24T06:34:18Z",
+   "hour": "2026-11-23T00:00:00Z",
+   "modelRun": null,
+   "source": "DMI / Copernicus Marine",
+   "hours": [
+    "2026-11-23T00:00:00Z"
+   ],
+   "stale": true,
+   "staleCause": "upstream",
+   "ageHours": 474.49,
+   "nearestOffsetHours": 474.49
+  },
+  "sit-cs2smos-arctic": {
+   "title": "Sea ice thickness, Arctic, 7 day means from CryoSat-2 and SMOS, October to April (AWI)",
+   "roots": [
+    "sit-cs2smos-arctic.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-11T12:33:41Z",
+   "hour": "2026-12-06T00:00:00Z",
+   "modelRun": null,
+   "source": "AWI CryoSat-2 and SMOS / Copernicus Marine",
+   "hours": [
+    "2026-12-06T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 162.49,
+   "nearestOffsetHours": 162.49
+  },
+  "sit-cs2smos-antarctic": {
+   "title": "Sea ice thickness, Antarctic, 7 day means from CryoSat-2 and SMOS (AWI)",
+   "roots": [
+    "sit-cs2smos-antarctic.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-11-24T06:34:18Z",
+   "hour": "2026-10-12T00:00:00Z",
+   "modelRun": null,
+   "source": "AWI CryoSat-2 and SMOS / Copernicus Marine",
+   "hours": [
+    "2026-10-12T00:00:00Z"
+   ],
+   "stale": true,
+   "staleCause": "upstream",
+   "ageHours": 1482.49,
+   "nearestOffsetHours": 1482.49
+  },
+  "ist-dmi": {
+   "title": "Sea and ice surface temperature, Arctic, daily analysis at 0.05 degree (DMI)",
+   "roots": [
+    "ist-dmi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T12:31:20Z",
+   "hour": "2026-12-11T00:00:00Z",
+   "modelRun": null,
+   "source": "DMI / Copernicus Marine",
+   "hours": [
+    "2026-12-11T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 42.49,
+   "nearestOffsetHours": 42.49
+  },
+  "sic-fmi": {
+   "title": "Sea ice concentration, Baltic Sea, daily ice charts in the ice season (FMI and SMHI)",
+   "roots": [
+    "sic-fmi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T15:24:40Z",
+   "hour": "2026-12-12T12:00:00Z",
+   "modelRun": null,
+   "source": "FMI and SMHI / Copernicus Marine",
+   "hours": [
+    "2026-12-12T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 6.49,
+   "nearestOffsetHours": 6.49
+  },
+  "sit-fmi": {
+   "title": "Sea ice thickness, Baltic Sea, daily ice charts in the ice season (FMI and SMHI)",
+   "roots": [
+    "sit-fmi.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T18:29:31Z",
+   "updated": "2026-12-12T15:24:40Z",
+   "hour": "2026-12-12T12:00:00Z",
+   "modelRun": null,
+   "source": "FMI and SMHI / Copernicus Marine",
+   "hours": [
+    "2026-12-12T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 6.49,
+   "nearestOffsetHours": 6.49
+  }
+ }
+}
