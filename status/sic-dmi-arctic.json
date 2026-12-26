@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sic-dmi-arctic",
+ "title": "Sea ice concentration, Arctic, daily at 1 km from SAR and AMSR (DMI)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:24:55Z",
+ "began": "2026-12-26T18:24:09Z",
+ "updated": "2026-12-16T21:23:26Z",
+ "hour": "2026-12-15T00:00:00Z",
+ "modelRun": null,
+ "source": "DMI / Copernicus Marine",
+ "hours": [
+  "2026-12-15T00:00:00Z"
+ ],
+ "files": {
+  "sic-dmi-arctic.json": {
+   "bytes": 2216947,
+   "sha256": "efdfabe8eebafa414b5d2fecb87d3fa5958c497b6355070fc610d6bf027d0a8b"
+  }
+ },
+ "tiles": {
+  "tiles-sic-dmi-arctic": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

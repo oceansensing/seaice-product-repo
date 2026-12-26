@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "sidrift-osisaf",
+ "title": "Sea ice drift, both poles, over 48 hours at 62.5 km (EUMETSAT OSI SAF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:24:55Z",
+ "began": "2026-12-26T18:23:45Z",
+ "updated": "2026-12-26T06:30:20Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "EUMETSAT OSI SAF / Copernicus Marine",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "sidrift-osisaf.json": {
+   "bytes": 2127717,
+   "sha256": "e0a2deba277fc947b1f5928b3a7451032aa44d300dcfcf5dcd0018f44fc5ae2e"
+  }
+ }
+}

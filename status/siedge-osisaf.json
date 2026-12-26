@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "siedge-osisaf",
+ "title": "Sea ice edge, both poles, daily: open water, open ice, closed ice (EUMETSAT OSI SAF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:24:55Z",
+ "began": "2026-12-26T18:23:18Z",
+ "updated": "2026-12-26T06:30:20Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "EUMETSAT OSI SAF / Copernicus Marine",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "siedge-osisaf.json": {
+   "bytes": 980978,
+   "sha256": "db209dba8ddbb13e6a48b0617f9ba0eedc9e9a761b5d04dd466900a238b87344"
+  }
+ },
+ "tiles": {
+  "tiles-siedge-osisaf": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

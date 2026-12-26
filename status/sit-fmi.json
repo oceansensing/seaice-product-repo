@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sit-fmi",
+ "title": "Sea ice thickness, Baltic Sea, daily ice charts in the ice season (FMI and SMHI)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:24:55Z",
+ "began": "2026-12-26T18:24:46Z",
+ "updated": "2026-12-26T15:23:49Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": null,
+ "source": "FMI and SMHI / Copernicus Marine",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "sit-fmi.json": {
+   "bytes": 480699,
+   "sha256": "b374f1b06bafacf5e5d7e33963c2953416fbba5504845ea908c09d7e18325f1d"
+  }
+ },
+ "tiles": {
+  "tiles-sit-fmi": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
