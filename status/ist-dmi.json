@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "ist-dmi",
+ "title": "Sea and ice surface temperature, Arctic, daily analysis at 0.05 degree (DMI)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T15:23:40Z",
+ "began": "2027-01-02T15:23:21Z",
+ "updated": "2027-01-02T12:26:08Z",
+ "hour": "2027-01-01T00:00:00Z",
+ "modelRun": null,
+ "source": "DMI / Copernicus Marine",
+ "hours": [
+  "2027-01-01T00:00:00Z"
+ ],
+ "files": {
+  "ist-dmi.json": {
+   "bytes": 1501725,
+   "sha256": "ad8530434a2a987fc9d306c5d66010a1c4ab043881a7fa8097411a13c5fa50c4"
+  }
+ },
+ "tiles": {
+  "tiles-ist-dmi": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

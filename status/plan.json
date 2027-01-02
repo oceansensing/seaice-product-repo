@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T15:20:44Z",
+ "mode": "full",
+ "products": {
+  "sic-osisaf": {
+   "tile_key": "v1-sic-osisaf20270101T000000Z"
+  },
+  "siedge-osisaf": {
+   "tile_key": "v1-siedge-osisaf20270101T000000Z"
+  },
+  "sitype-osisaf": {
+   "tile_key": "v1-sitype-osisaf20270101T000000Z"
+  },
+  "sidrift-dtu": {
+   "tile_key": "v1-sidrift-dtu20270102T000000Z",
+   "held_key": "v1-sidrift-dtu20270101T120000Z"
+  },
+  "sic-dmi-arctic": {
+   "tile_key": "v1-sic-dmi-arctic20261215T000000Z"
+  },
+  "sic-dmi-antarctic": {
+   "tile_key": "v1-sic-dmi-antarctic20261123T000000Z"
+  },
+  "sit-cs2smos-arctic": {
+   "tile_key": "v1-sit-cs2smos-arctic20261228T000000Z+qualityflag3dropped"
+  },
+  "sit-cs2smos-antarctic": {
+   "tile_key": "v1-sit-cs2smos-antarctic20261012T000000Z+qualityflag3dropped"
+  },
+  "ist-dmi": {
+   "tile_key": "v1-ist-dmi20270101T000000Z"
+  },
+  "sic-fmi": {
+   "tile_key": "v1-sic-fmi20270102T120000Z",
+   "held_key": "v1-sic-fmi20270101T120000Z"
+  },
+  "sit-fmi": {
+   "tile_key": "v1-sit-fmi20270102T120000Z",
+   "held_key": "v1-sit-fmi20270101T120000Z"
+  }
+ }
+}

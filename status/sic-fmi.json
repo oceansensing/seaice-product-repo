@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sic-fmi",
+ "title": "Sea ice concentration, Baltic Sea, daily ice charts in the ice season (FMI and SMHI)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T15:23:40Z",
+ "began": "2027-01-02T15:23:25Z",
+ "updated": "2027-01-02T15:23:40Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "FMI and SMHI / Copernicus Marine",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "sic-fmi.json": {
+   "bytes": 480783,
+   "sha256": "0a4039cca3b5e9c63031ba695c6cf9a9a33de938201f6312ade6c598c121e444"
+  }
+ },
+ "tiles": {
+  "tiles-sic-fmi": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

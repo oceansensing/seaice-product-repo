@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sitype-osisaf",
+ "title": "Sea ice type, both poles, daily: open water, first-year, multi-year, ambiguous (EUMETSAT OSI SAF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T15:23:40Z",
+ "began": "2027-01-02T15:22:28Z",
+ "updated": "2027-01-02T06:30:44Z",
+ "hour": "2027-01-01T00:00:00Z",
+ "modelRun": null,
+ "source": "EUMETSAT OSI SAF / Copernicus Marine",
+ "hours": [
+  "2027-01-01T00:00:00Z"
+ ],
+ "files": {
+  "sitype-osisaf.json": {
+   "bytes": 981119,
+   "sha256": "97daa2c00685bcdeb0ac39906c2e8cacdd12da65e5a1f1b4cc3d1ac5fa2a42f6"
+  }
+ },
+ "tiles": {
+  "tiles-sitype-osisaf": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
